@@ -1,2 +1,2 @@
-Nome: José Felipe de Castro Martins \n
+Nome: José Felipe de Castro Martins
 RA: 22.120.029-8
