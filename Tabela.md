@@ -1,3 +1,4 @@
+[Tabela.xlsx](https://github.com/zelipe11/Text-to-hash/files/12833577/Tabela.xlsx)
 |Texto|SHA256 Gerado|MD5 Gerado|SHA256 Fornecido|MD5 Fornecido|Resultado|
 |:----|:----|:----|:----|:----|:----|
 |A primeira das instituições criadas pelo Pe. Roberto Sabóia de Medeiros foi a antiga Escola Superior de Administração de Negócios de São Paulo - ESAN/SP. |d24de3ec3835115c576a55188a31761b73af93ed2c45a171c810bb66b24b08f9 |c850e1a34a6ed572e0758ccd9c615bda |d24de3ec3835115c576a55188a31761b73af93ed2c45a171c810bb66b24b08f9 |c850e1a34a6ed572e0758ccd9c615bda |Ambos corretos|
